@@ -7,6 +7,11 @@ Monster telekinetically flings a player away
 Player casts featherfall in the air to stall their momentum
 Player chains smokescreen to cover their position and hide
 
+Q1: Resistance against telekinises
+Q2: Determine fling distance before interupt
+Q3: 
+
+
 Scene 2
 P1 charges E1 and E2
 E1 prepares to ward them off with their montante
