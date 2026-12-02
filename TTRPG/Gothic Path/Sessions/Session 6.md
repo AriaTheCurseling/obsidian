@@ -8,7 +8,11 @@ The enemies will be a mix of living and dead infected creatures, some of the liv
 A creature resisting infection is gradually worn down, the infection takes actions at the end of turn in addition to the creature and actions can be spend to suppress the infection's actions.
 
 
-
+Dependencies:
+1. Sheet for infection, which actions can it take? how difficult is resisting?
+2. Creatures for fighting
+3. Allies, abilities and personalities
+4. 
 
 
 
