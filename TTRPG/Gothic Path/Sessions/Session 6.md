@@ -14,5 +14,10 @@ Dependencies:
 3. Allies, abilities and personalities
 4. Environments
 
+DC 20 Fort to resist getting infected, critical grants imunity
+DC 10 Will to resist influence, every 10 you beat it by reduces its actions by 1
+All physical stats increased by 1
+
+
 
 
