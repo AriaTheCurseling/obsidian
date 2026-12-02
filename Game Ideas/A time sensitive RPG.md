@@ -8,7 +8,7 @@ Player casts featherfall in the air to stall their momentum
 Player chains smokescreen to cover their position and hide
 
 Q1: Resistance against telekinises
-Q2: Determine fling distance before interupt
+Q2: Determine fling distance before interupt - skill & reaction
 Q3: 
 
 
