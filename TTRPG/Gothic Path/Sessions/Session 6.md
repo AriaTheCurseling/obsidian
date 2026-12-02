@@ -12,7 +12,7 @@ Dependencies:
 1. Sheet for infection, which actions can it take? how difficult is resisting?
 2. Creatures for fighting
 3. Allies, abilities and personalities
-4. 
+4. Environments
 
 
 
