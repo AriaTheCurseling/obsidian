@@ -1,5 +1,14 @@
-
 #### Prep
 The players are headed for the core of the spore infestation, it's been known to infect animals, taking control of them and draining others of resources. 
 
-The plants in the
+The plants in the area will be incredibly happy and agreeable, practically brimming with energy. They can move and be persuaded to help.
+
+The enemies will be a mix of living and dead infected creatures, some of the living will actively resist the infection. The infection might spread to players.
+
+A creature resisting infection is gradually worn down, the infection takes actions at the end of turn in addition to the creature and actions can be spend to suppress the infection's actions.
+
+
+
+
+
+
