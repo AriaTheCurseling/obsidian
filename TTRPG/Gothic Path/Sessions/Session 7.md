@@ -1,5 +1,3 @@
-
-
 The players return and tell the guard captain of the golem and the three liquids as well as its creator, Valor
 
 
