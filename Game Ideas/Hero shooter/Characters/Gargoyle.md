@@ -10,3 +10,7 @@ Sand manipulation
 Terrain control
 Wind
 Storm
+Petrification
+Movement
+Position lockdown
+Damage reduction
