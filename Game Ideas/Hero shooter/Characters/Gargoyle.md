@@ -1,4 +1,4 @@
 
 
 Sand wall
-shifting sands form a wall blocking proh
+shifting sands form a wall blocking projectiles and movement, 
