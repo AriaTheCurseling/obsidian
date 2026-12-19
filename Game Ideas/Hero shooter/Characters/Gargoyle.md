@@ -6,4 +6,7 @@ shifting sands form a wall blocking projectiles and movement. petrifies people m
 
 
 Themes
-Sand manip
+Sand manipulation
+Terrain control
+Wind
+Storm
