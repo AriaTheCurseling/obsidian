@@ -2,7 +2,7 @@
 Flamethrower
 
 Sand wall
-shifting sands form a wall blocking projectiles and movement. petrifies people moving through it? 
+shifting sands form a wall blocking projectiles and movement. petrifies enemies moving through it. 
 
 Wind charge for self and enemy propulsion
 
