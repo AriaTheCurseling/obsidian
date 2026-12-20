@@ -1,5 +1,5 @@
 
-Flamethrower
+Short range primary
 
 Sand wall
 shifting sands form a wall blocking projectiles and movement. petrifies enemies moving through it. 
