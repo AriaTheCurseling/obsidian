@@ -26,6 +26,7 @@ Movement
 Position lockdown
 Damage reduction
 
+A low damage character that seperates enemies from the pack to kill them in close quarters
 
 A wall
 A safety
