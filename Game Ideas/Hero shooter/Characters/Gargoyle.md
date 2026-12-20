@@ -25,3 +25,7 @@ Petrification
 Movement
 Position lockdown
 Damage reduction
+
+
+A wall
+A safety
