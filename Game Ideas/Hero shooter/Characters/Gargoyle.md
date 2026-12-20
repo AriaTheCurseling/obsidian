@@ -1,5 +1,7 @@
 
-Short range primary
+Short range primary, medium damage, petrifies
+
+Secondary? 
 
 Sand wall
 shifting sands form a wall blocking projectiles and movement. petrifies enemies moving through it. 
