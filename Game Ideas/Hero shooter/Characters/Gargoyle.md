@@ -11,7 +11,7 @@ Dash
 Self petrify as damage protection
 
 
-Petrification as a debuff that soaks of healing, 
+Petrification as a debuff that soaks of healing, inflicting a slight slow until removed by healing, costing that healing to remove it. 
 
 
 Themes
