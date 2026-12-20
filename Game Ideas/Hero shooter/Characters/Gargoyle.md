@@ -29,3 +29,4 @@ Damage reduction
 
 A wall
 A safety
+A mobility stopper
