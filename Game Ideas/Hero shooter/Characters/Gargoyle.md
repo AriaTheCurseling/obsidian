@@ -6,7 +6,7 @@ shifting sands form a wall blocking projectiles and movement. petrifies enemies 
 
 Wind charge for self and enemy propulsion
 
-Movement direction Dash
+Movement direction dash
 
 Self petrify as damage protection
 
