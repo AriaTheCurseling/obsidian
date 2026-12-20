@@ -6,9 +6,11 @@ shifting sands form a wall blocking projectiles and movement. petrifies enemies 
 
 Wind charge for self and enemy propulsion
 
-Dash
+Movement direction Dash
 
 Self petrify as damage protection
+
+
 
 
 Petrification as a debuff that soaks of healing, inflicting a slight slow until removed by healing, costing that healing to remove it. 
