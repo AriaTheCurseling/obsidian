@@ -11,7 +11,7 @@ Dash
 Self petrify as damage protection
 
 
-Pe
+Petrification as a debuff that soaks of healing, 
 
 
 Themes
